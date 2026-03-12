@@ -1,0 +1,18 @@
+﻿{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "SDMVCDay14": "Server=.;DataBase=SDApiAuthDay14;Trusted_Connection=true;TrustServerCertificate=true"
+  },
+  "JwtSettings": {
+    "Issuer": "CompanySystem",
+    "Audience": "CompanySystemClient",
+    "DurationInMinutes": 600,
+    "SecretKey": "JVNg4ijfYm+q7Ekx3jiMcMFggctux65zgipeFpV+o1I="
+  }
+}

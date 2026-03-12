@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\dtos\\debug\\debugtokenstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\dtos\\debug\\debugtokenstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\controllers\\testauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\controllers\\testauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\data\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\data\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\migrations\\20260312112529_initcreateidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\migrations\\20260312112529_initcreateidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\data\\models\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\data\\models\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\data\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\data\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|d:\\iti\\asp.net core mvc\\lab\\lab14\\auth-api\\auth-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{679CAB45-70AF-A214-D608-F26345EE8CF0}|Auth-Api\\Auth-Api.csproj|solutionrelative:auth-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DebugTokenStorage.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\DTOs\\DEBUG\\DebugTokenStorage.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\DTOs\\DEBUG\\DebugTokenStorage.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\DTOs\\DEBUG\\DebugTokenStorage.cs",
+              "RelativeToolTip": "Auth-Api\\DTOs\\DEBUG\\DebugTokenStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:26:17.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestAuthController.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Controllers\\TestAuthController.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\Controllers\\TestAuthController.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Controllers\\TestAuthController.cs",
+              "RelativeToolTip": "Auth-Api\\Controllers\\TestAuthController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:43:08.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Auth-Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwv2EAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:42:40.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Program.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\Program.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Program.cs",
+              "RelativeToolTip": "Auth-Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:06:06.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Auth-Api\\appsettings.json",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\appsettings.json",
+              "RelativeToolTip": "Auth-Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T11:15:02.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TokenDto.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\DTOs\\TokenDto.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\DTOs\\TokenDto.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\DTOs\\TokenDto.cs",
+              "RelativeToolTip": "Auth-Api\\DTOs\\TokenDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:14:59.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Data\\Settings\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\Data\\Settings\\JwtSettings.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Data\\Settings\\JwtSettings.cs",
+              "RelativeToolTip": "Auth-Api\\Data\\Settings\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:24:38.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Auth-Api\\appsettings.Development.json",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\appsettings.Development.json",
+              "RelativeToolTip": "Auth-Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T11:15:04.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\DTOs\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\DTOs\\UserLoginDto.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\DTOs\\UserLoginDto.cs",
+              "RelativeToolTip": "Auth-Api\\DTOs\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:16:02.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\DTOs\\RegisterDto.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "Auth-Api\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:13:29.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Data\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\Data\\Context\\AppDbContext.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Data\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Auth-Api\\Data\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:12:18.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260312112529_initCreateIdentity.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Migrations\\20260312112529_initCreateIdentity.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\Migrations\\20260312112529_initCreateIdentity.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Migrations\\20260312112529_initCreateIdentity.cs",
+              "RelativeToolTip": "Auth-Api\\Migrations\\20260312112529_initCreateIdentity.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:25:30.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationRole.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Data\\Models\\ApplicationRole.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\Data\\Models\\ApplicationRole.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Data\\Models\\ApplicationRole.cs",
+              "RelativeToolTip": "Auth-Api\\Data\\Models\\ApplicationRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:20:23.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Data\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Auth-Api\\Data\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Data\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Auth-Api\\Data\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:20:11.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Auth-Api\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ITI\\ASP.NET Core MVC\\lab\\lab14\\Auth-Api\\Auth-Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Auth-Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T11:04:18.023Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

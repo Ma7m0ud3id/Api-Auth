@@ -1,0 +1,19 @@
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Auth_Api.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class TestAuthController : ControllerBase
+    {
+        [HttpGet]
+        [Route("Test")]
+        [Authorize]
+        public IActionResult Test()
+        {
+            return Ok(new { Message = "You are authorized to access this endpoint" });
+        }
+    }
+}
